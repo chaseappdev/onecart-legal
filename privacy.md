@@ -5,7 +5,7 @@ title: Privacy Policy — One Cart
 
 # Privacy Policy
 
-_Last updated: June 19, 2026_
+_Last updated: July 8, 2026_
 
 This policy explains what information One Cart collects, how it's used, and the choices you have. One Cart is a shopping intelligence app operated by Chase Magdaleno, the individual developer of the app. If anything here is unclear, email **ctmagdaleno@gmail.com** and we'll answer.
 
@@ -13,7 +13,7 @@ This policy explains what information One Cart collects, how it's used, and the 
 
 - We collect only what the app needs to work: your account, your lists, and (if you opt in) a push token so we can notify you about shared list activity.
 - We don't sell your data. We don't share it with advertisers. We don't track you across apps or websites.
-- Your list content lives in your account. You can request deletion at any time by emailing us.
+- Your list content lives in your account. You can delete your account — and everything in it — anytime from the Profile tab.
 
 ## What we collect
 
@@ -29,6 +29,7 @@ This policy explains what information One Cart collects, how it's used, and the 
 
 ### Your content
 - **Lists and items** you create, including item name, price, URL, notes, image URL, purchase status, and priority. This is the core content of the app.
+- **Price history** for your items — when an item's price changes (including when our daily check of bookmarked items finds a new price), we record the price and date so we can show you the trend and alert you to drops.
 - **Share codes and collaborator memberships** you generate when you share a list with someone.
 
 ### Automatically collected
@@ -61,8 +62,8 @@ We do not use your data for advertising, profiling, or resale.
 ## Data retention and deletion
 
 - We keep your data as long as your account exists.
-- To delete your account and all associated data, email **ctmagdaleno@gmail.com** from the email on the account. Deletion is complete within 30 days.
-- An in-app "Delete Account" option is planned before public App Store launch.
+- To delete your account and all associated data, open the app and go to **Profile → Delete Account**. Deletion is immediate and permanent — your account, lists, items, price history, and shared-list connections are all removed.
+- You can also request deletion by emailing **ctmagdaleno@gmail.com** from the email on the account; email requests are completed within 30 days.
 - Push tokens are removed automatically when you disable notifications for One Cart in iOS Settings and the app updates the record.
 
 ## Your rights
